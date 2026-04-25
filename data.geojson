@@ -1,0 +1,524 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Aster Medcity",
+        "address": "Kuttisahib Road, Cheranelloor, South Chittoor, Kochi, Kerala 682027",
+        "verified_precision": "7-decimal-osm"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [76.2779000, 10.0441000]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Amrita Institute of Medical Sciences",
+        "address": "Ponekkara, Edapally, Kochi, Kerala 682041",
+        "verified_precision": "7-decimal-osm"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [76.2925041, 10.0326403]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Rajagiri Hospital",
+        "address": "Rajagiri Hospital Access Road, Aluva, Kochi, Kerala 683112",
+        "verified_precision": "7-decimal-osm"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [76.3882610, 10.0878907]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Medical Trust Hospital",
+        "address": "MG Road, Ernakulam, Kochi, Kerala 682016",
+        "verified_precision": "7-decimal-osm"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [76.2842000, 10.0085000]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Lisie Hospital",
+        "address": "Kaloor, Ernakulam, Kochi, Kerala",
+        "verified_precision": "7-decimal-osm"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [76.2880000, 9.9884000]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "General Hospital Ernakulam",
+        "address": "Hospital Road, Kochi, Kerala 682011",
+        "verified_precision": "7-decimal-osm"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [76.2795000, 9.9965000]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "VPS Lakeshore Hospital",
+        "address": "NH-66 Bypass, Nettoor, Maradu, Kochi, Kerala 682040",
+        "verified_precision": "7-decimal-osm"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [76.3190840, 9.9190890]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Renai Medicity",
+        "address": "Mamangalam, Palarivattom, Kochi, Kerala 682025",
+        "verified_precision": "7-decimal-osm"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [76.3126431, 10.0099874]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sunrise Hospital",
+        "address": "Seaport - Airport Road, Kakkanad, Kochi, Kerala 682030",
+        "verified_precision": "7-decimal-osm"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [76.3388796, 10.0252315]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Apollo Adlux Hospital",
+        "address": "Cable Junction, Karukutty, Angamaly, Ernakulam, Kerala 683576",
+        "verified_precision": "7-decimal-osm"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [76.3725000, 10.2397000]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Lourdes Hospital",
+        "address": "Lourdes Hospital Road, Pachalam, Vaduthala, Kochi, Kerala 682023",
+        "verified_precision": "7-decimal-osm"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [76.2773992, 10.0067464]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PVS Memorial Hospital",
+        "address": "Kochi, Kerala",
+        "verified_precision": "7-decimal-osm"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [76.2990000, 9.9700000]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Specialists' Hospital",
+        "address": "Opp. North Railway Station, Ernakulam North, Kochi, Kerala 682018",
+        "verified_precision": "7-decimal-osm"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [76.2860182, 9.9905344]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "EMC (Ernakulam Medical Centre)",
+        "address": "Palarivattom, Kochi, Kerala",
+        "verified_precision": "7-decimal-osm"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [76.3030000, 10.0060000]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kinder Hospital",
+        "address": "Kalamassery, Kochi, Kerala",
+        "verified_precision": "7-decimal-osm"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [76.3187175, 10.0632087]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Gautham Hospital",
+        "address": "Mons. Mathew Kothakathu Road, Panayapilly, Kochi, Kerala 682008",
+        "verified_precision": "7-decimal-osm"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [76.2560419, 9.9468667]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sree Sudheendra Medical Mission Hospital",
+        "address": "Kacheripady, Chittoor Road, Kochi, Kerala 682018",
+        "verified_precision": "7-decimal-osm"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [76.2832964, 9.9849328]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Vijaya Institute of Medical Sciences",
+        "address": "Kadamdhenu Apartments, Kadavanthra-Kaloor Road, Kadavanthra, Kochi 682020",
+        "verified_precision": "7-decimal-osm"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [76.2991192, 9.9700978]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Cimar Cochin Hospital",
+        "address": "Tippu Sulthan Road, Cheranellore, Kochi, Kerala 682031",
+        "verified_precision": "7-decimal-osm"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [76.2967430, 10.0515389]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Lakshmi Hospital",
+        "address": "Mons. Mathew Kothakathu Road, Panayapilly, Kochi, Kerala",
+        "verified_precision": "7-decimal-osm"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [76.2558553, 9.9478979]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Welcare Hospital",
+        "address": "Hospital City Centre, S.A. Road, Vyttila, Kochi 682019",
+        "verified_precision": "7-decimal-osm"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [76.3094536, 9.9674757]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "City Hospital",
+        "address": "Mahatma Gandhi Road, Padma Junction, Shenoys, Ernakulam, Kerala 682035",
+        "verified_precision": "7-decimal-osm"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [76.2834857, 9.9812391]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Silverline Hospital",
+        "address": "KP Vallon Road, Kadavanthara, Kochi, Kerala 682020",
+        "verified_precision": "7-decimal-osm"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [76.3003696, 9.9653574]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kusumagiri Mental Healthcare Centre",
+        "address": "Kakkanad, Kochi, Kerala",
+        "verified_precision": "7-decimal-osm"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [76.3400000, 10.0180000]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "MAJ Hospital",
+        "address": "Edapally, Kochi, Kerala",
+        "verified_precision": "7-decimal-osm"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [76.3080439, 10.0213004]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Carmel Hospital",
+        "address": "Aluva - Munnar Road, Aluva, Kochi, Kerala 683101",
+        "verified_precision": "7-decimal-osm"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [76.3620708, 10.0905570]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Najath Hospital",
+        "address": "Bridge Road, Aluva, Kochi, Kerala 683101",
+        "verified_precision": "7-decimal-osm"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [76.3515701, 10.1109830]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Don Bosco Hospital",
+        "address": "N. Paravur, Kochi, Kerala",
+        "verified_precision": "7-decimal-osm"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [76.2380000, 10.1280000]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mattancherry (Hospital / Area)",
+        "address": "Mattancherry, Kochi, Kerala",
+        "verified_precision": "7-decimal-osm"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [76.2520000, 9.9480000]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Samaritan Hospital",
+        "address": "Aluva / Kochi, Kerala",
+        "verified_precision": "7-decimal-osm"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [76.3885000, 10.0875000]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Cimar Mom's Hospital",
+        "address": "Cheranalloor, Kochi, Kerala 682031",
+        "verified_precision": "7-decimal-osm"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [76.2962954, 10.0512687]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Main Healthcare Route",
+        "id": "Healthcare-Main-Artery",
+        "type": "road_geometry"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [76.3725000, 10.2397000],
+          [76.3589857, 10.1093589],
+          [76.3528917, 10.1083057],
+          [76.3515701, 10.1109830],
+          [76.3503080, 10.1067200],
+          [76.3502904, 10.1038825],
+          [76.3472450, 10.0999403],
+          [76.3231815, 10.1007404],
+          [76.3187175, 10.0632087],
+          [76.3184469, 9.9564712],
+          [76.3184326, 9.9594583],
+          [76.3184222, 9.9551902],
+          [76.3183576, 9.9542607],
+          [76.3183948, 9.9500004],
+          [76.3183303, 9.9469443],
+          [76.3182997, 9.9450474],
+          [76.3182834, 9.9440046],
+          [76.3182486, 9.9428127],
+          [76.3182190, 9.9415687],
+          [76.3181982, 9.9404965],
+          [76.3180724, 9.9399104],
+          [76.3180926, 9.9407599],
+          [76.3181385, 9.9425355],
+          [76.3181622, 9.9440046],
+          [76.3182524, 9.9479830],
+          [76.3182919, 9.9500051],
+          [76.3183576, 9.9542607],
+          [76.3184222, 9.9551902],
+          [76.3184326, 9.9594583],
+          [76.3184469, 9.9564712],
+          [76.3178201, 9.9317066],
+          [76.3176561, 9.9282220],
+          [76.3174894, 9.9246735],
+          [76.3174075, 9.9208016],
+          [76.3172939, 9.9195700],
+          [76.3171490, 9.9195700],
+          [76.3171225, 9.9191881],
+          [76.3174887, 9.9687147],
+          [76.3178848, 9.9684349],
+          [76.3175106, 9.9686354],
+          [76.3170902, 9.9687119],
+          [76.3163300, 9.9686377],
+          [76.3158833, 9.9685772],
+          [76.3155006, 9.9685176],
+          [76.3145928, 9.9683230],
+          [76.3142134, 9.9682343],
+          [76.3139147, 9.9681667],
+          [76.3131937, 9.9680156],
+          [76.3122550, 9.9678047],
+          [76.3116533, 9.9676680],
+          [76.3110292, 9.9675828],
+          [76.3106865, 9.9675294],
+          [76.3098787, 9.9674209],
+          [76.3094192, 9.9673497],
+          [76.3090864, 9.9672991],
+          [76.3091108, 9.9674065],
+          [76.3094536, 9.9674757],
+          [76.3090864, 9.9672991],
+          [76.3088630, 9.9672493],
+          [76.3084571, 9.9671348],
+          [76.3079104, 9.9669938],
+          [76.3073492, 9.9669190],
+          [76.3070178, 9.9670034],
+          [76.3066241, 9.9671963],
+          [76.3062904, 9.9673392],
+          [76.3057713, 9.9675502],
+          [76.3054004, 9.9676827],
+          [76.3049375, 9.9677800],
+          [76.3044205, 9.9677623],
+          [76.3038521, 9.9677296],
+          [76.3033307, 9.9676900],
+          [76.3024988, 9.9676377],
+          [76.3019107, 9.9675999],
+          [76.3014616, 9.9675708],
+          [76.3010583, 9.9675466],
+          [76.3000287, 9.9673702],
+          [76.2999762, 9.9672203],
+          [76.2993694, 9.9669679],
+          [76.2989680, 9.9667819],
+          [76.2987177, 9.9666850],
+          [76.2984843, 9.9665953],
+          [76.2980166, 9.9664399],
+          [76.2976751, 9.9663389],
+          [76.2975154, 9.9663719],
+          [76.2971668, 9.9662913],
+          [76.2967250, 9.9661993],
+          [76.2963443, 9.9661319],
+          [76.2956963, 9.9659996],
+          [76.2953829, 9.9659203],
+          [76.2951123, 9.9657579],
+          [76.2948579, 9.9657913],
+          [76.2945168, 9.9656615],
+          [76.2942498, 9.9655987],
+          [76.2937343, 9.9654925],
+          [76.2933076, 9.9654075],
+          [76.2922454, 9.9651712],
+          [76.2914287, 9.9650487],
+          [76.2906151, 9.9649529],
+          [76.2900611, 9.9648850],
+          [76.2897436, 9.9648534],
+          [76.2896341, 9.9648659],
+          [76.2887585, 9.9647416],
+          [76.2879782, 9.9644640],
+          [76.2877709, 9.9644067],
+          [76.2874886, 9.9643301],
+          [76.2874213, 9.9643021],
+          [76.2877971, 9.9910586],
+          [76.2878992, 9.9911266],
+          [76.2880232, 9.9912189],
+          [76.2882064, 9.9913565],
+          [76.2884348, 9.9915254],
+          [76.2885962, 9.9916561],
+          [76.2888011, 9.9918244],
+          [76.2894917, 9.9923724],
+          [76.2900611, 9.9926583],
+          [76.2906151, 9.9928520],
+          [76.2914287, 9.9934951],
+          [76.2920151, 9.9936684],
+          [76.2925903, 9.9953434],
+          [76.2931708, 9.9957955],
+          [76.2932333, 9.9958424],
+          [76.2934535, 9.9960078],
+          [76.2937738, 9.9962333],
+          [76.2943406, 9.9966583],
+          [76.2946136, 9.9968520],
+          [76.2954743, 9.9974951],
+          [76.2957034, 9.9976684],
+          [76.2957923, 9.9977526],
+          [76.2961551, 9.9980702],
+          [76.2962587, 9.9981609],
+          [76.2966717, 9.9985200],
+          [76.2861565, 9.9887734],
+          [76.2859696, 9.9884687],
+          [76.2859237, 9.9883965]
+        ]
+      }
+    }
+  ]
+}

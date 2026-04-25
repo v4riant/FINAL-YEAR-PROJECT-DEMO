@@ -1,0 +1,1130 @@
+[
+{
+"id": "e856b066",
+"ts": "2026-02-05T00:40:13.625866",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "UNIT-491: Copy. Acknowledged.",
+"type": "STATUS"
+},
+{
+"id": "21c674c6",
+"ts": "2026-02-05T00:40:27.768304",
+"sender": "HQ",
+"recipient": "ALL",
+"message": "⚠️ Mission CMD-1770231049-143 re-dispatched — UNIT-491 offline. Amrita AIMS (Edappally) → Kinder Hospital (Pathadipalam)",
+"type": "HQ_ALERT"
+},
+{
+"id": "fd5af026",
+"ts": "2026-02-05T00:58:55.848585",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "UNIT-491: ETA 5 minutes.",
+"type": "STATUS"
+},
+{
+"id": "3ed360c8",
+"ts": "2026-02-05T01:00:12.392286",
+"sender": "HQ",
+"recipient": "ALL",
+"message": "⚠️ Mission CMD-1770231049-143 re-dispatched — UNIT-491 offline. Amrita AIMS (Edappally) → Kinder Hospital (Pathadipalam)",
+"type": "HQ_ALERT"
+},
+{
+"id": "a7234069",
+"ts": "2026-02-05T01:00:12.393253",
+"sender": "HQ",
+"recipient": "ALL",
+"message": "⚠️ Mission DRV-1770233214 re-dispatched — UNIT-491 offline. Aster Medcity (Cheranallur) → Amrita AIMS (Edappally)",
+"type": "HQ_ALERT"
+},
+{
+"id": "2ecb4350",
+"ts": "2026-02-05T01:00:36.505564",
+"sender": "HQ",
+"recipient": "ALL",
+"message": "Green Wave GRANTED — Proceed with caution.",
+"type": "HQ_GREENWAVE"
+},
+{
+"id": "936015e7",
+"ts": "2026-02-05T01:00:46.975097",
+"sender": "HQ",
+"recipient": "ALL",
+"message": "Proceed to destination. Maintain speed.",
+"type": "HQ_BROADCAST"
+},
+{
+"id": "87d9ade0",
+"ts": "2026-02-05T01:00:52.714730",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "UNIT-491: ETA 5 minutes.",
+"type": "STATUS"
+},
+{
+"id": "70ba731a",
+"ts": "2026-02-05T01:01:04.925036",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "GREEN WAVE REQUEST from UNIT-491",
+"type": "REQUEST"
+},
+{
+"id": "ace86ac3",
+"ts": "2026-02-05T01:01:17.284399",
+"sender": "HQ",
+"recipient": "UNIT-491",
+"message": "Green Wave GRANTED — Proceed with caution.",
+"type": "HQ_GREENWAVE"
+},
+{
+"id": "44a7be87",
+"ts": "2026-02-05T01:08:29.688042",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "SOS — UNIT-491 EMERGENCY ASSISTANCE REQUIRED",
+"type": "CRITICAL"
+},
+{
+"id": "81052cf2",
+"ts": "2026-02-05T01:09:09.127175",
+"sender": "HQ",
+"recipient": "ALL",
+"message": "Green Wave GRANTED — Proceed with caution.",
+"type": "HQ_GREENWAVE"
+},
+{
+"id": "106f1a44",
+"ts": "2026-02-05T01:09:11.187508",
+"sender": "HQ",
+"recipient": "ALL",
+"message": "Green Wave GRANTED — Proceed with caution.",
+"type": "HQ_GREENWAVE"
+},
+{
+"id": "95708f7e",
+"ts": "2026-02-05T01:09:19.243877",
+"sender": "HQ",
+"recipient": "ALL",
+"message": "Standby — Await further instructions.",
+"type": "HQ_ALERT"
+},
+{
+"id": "07d71631",
+"ts": "2026-02-05T01:09:24.549012",
+"sender": "HQ",
+"recipient": "ALL",
+"message": "Proceed to destination. Maintain speed.",
+"type": "HQ_BROADCAST"
+},
+{
+"id": "505e237f",
+"ts": "2026-02-05T01:09:30.111846",
+"sender": "HQ",
+"recipient": "UNIT-491",
+"message": "Proceed to destination. Maintain speed.",
+"type": "HQ_BROADCAST"
+},
+{
+"id": "6a672a4e",
+"ts": "2026-02-05T01:25:40.513650",
+"sender": "HQ",
+"recipient": "UNIT-491",
+"message": "🚨 NEW MISSION CMD-1770234940-334: Carmel Hospital (Aluva) → Amrita AIMS (Edappally). Mission will appear automatically.",
+"type": "HQ_DISPATCH"
+},
+{
+"id": "444a3cf4",
+"ts": "2026-02-05T01:26:02.729759",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "UNIT-491: Copy. Acknowledged.",
+"type": "STATUS"
+},
+{
+"id": "3504634c",
+"ts": "2026-02-05T01:26:02.730454",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "UNIT-491: Copy. Acknowledged.",
+"type": "STATUS"
+},
+{
+"id": "ccc245a1",
+"ts": "2026-02-05T01:26:10.131077",
+"sender": "HQ",
+"recipient": "ALL",
+"message": "⚠️ Mission CMD-1770234940-334 re-dispatched — UNIT-491 offline. Carmel Hospital (Aluva) → Amrita AIMS (Edappally)",
+"type": "HQ_ALERT"
+},
+{
+"id": "7b8d3831",
+"ts": "2026-02-05T01:26:14.233639",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "🆘 SOS - UNIT-491 EMERGENCY at (10.1100, 76.3500)",
+"type": "CRITICAL"
+},
+{
+"id": "86a97592",
+"ts": "2026-02-05T01:26:14.234298",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "🆘 SOS - UNIT-491 EMERGENCY at (10.1100, 76.3500)",
+"type": "CRITICAL"
+},
+{
+"id": "ba202c24",
+"ts": "2026-02-05T01:26:23.530319",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "UNIT-491: ETA 5 minutes.",
+"type": "STATUS"
+},
+{
+"id": "f5a93c65",
+"ts": "2026-02-05T01:26:23.531415",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "UNIT-491: ETA 5 minutes.",
+"type": "STATUS"
+},
+{
+"id": "a30c69a7",
+"ts": "2026-02-05T01:34:12.571428",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "⚠️ MISSION CANCELLED by driver - CMD-1770234940-334 (UNIT-491)",
+"type": "WARNING"
+},
+{
+"id": "d14c0a2e",
+"ts": "2026-02-06T19:41:38.523843",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "Driver-initiated run: DRV-1770387098 — UNIT-491 Aster Medcity (Cheranallur) → Amrita AIMS (Edappally)",
+"type": "STATUS"
+},
+{
+"id": "7566b257",
+"ts": "2026-02-06T19:54:41.938589",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "UNIT-491: hi",
+"type": "STATUS"
+},
+{
+"id": "53b629c1",
+"ts": "2026-02-06T19:54:41.939378",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "UNIT-491: hi",
+"type": "STATUS"
+},
+{
+"id": "0bd68296",
+"ts": "2026-02-06T19:55:11.942116",
+"sender": "HQ",
+"recipient": "ALL",
+"message": "⚠️ Mission DRV-1770387098 re-dispatched — UNIT-491 offline. Aster Medcity (Cheranallur) → Amrita AIMS (Edappally)",
+"type": "HQ_ALERT"
+},
+{
+"id": "90d07720",
+"ts": "2026-02-06T19:55:41.029918",
+"sender": "HQ",
+"recipient": "UNIT-491",
+"message": "hi",
+"type": "HQ_BROADCAST"
+},
+{
+"id": "90ce64eb",
+"ts": "2026-02-06T19:55:59.759540",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "UNIT-491: ETA 5 minutes.",
+"type": "STATUS"
+},
+{
+"id": "50b041c8",
+"ts": "2026-02-06T19:55:59.760251",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "UNIT-491: ETA 5 minutes.",
+"type": "STATUS"
+},
+{
+"id": "1c7a3d5a",
+"ts": "2026-02-06T19:56:28.649172",
+"sender": "HQ",
+"recipient": "UNIT-491",
+"message": "huhu",
+"type": "HQ_BROADCAST"
+},
+{
+"id": "bdc7ae97",
+"ts": "2026-02-06T20:02:33.954870",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "Driver-initiated run: DRV-1770388353 — UNIT-491 Aster Medcity (Cheranallur) → Amrita AIMS (Edappally)",
+"type": "STATUS"
+},
+{
+"id": "10ee5b8b",
+"ts": "2026-02-06T20:05:44.673450",
+"sender": "HQ",
+"recipient": "ALL",
+"message": "⚠️ Mission DRV-1770388353 re-dispatched — UNIT-491 offline. Aster Medcity (Cheranallur) → Amrita AIMS (Edappally)",
+"type": "HQ_ALERT"
+},
+{
+"id": "32670889",
+"ts": "2026-02-06T20:08:59.631747",
+"sender": "HQ",
+"recipient": "ALL",
+"message": "⚠️ Mission DRV-1770388353 re-dispatched — UNIT-491 offline. Aster Medcity (Cheranallur) → Amrita AIMS (Edappally)",
+"type": "HQ_ALERT"
+},
+{
+"id": "9bf8e48a",
+"ts": "2026-02-06T20:10:42.974871",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "⚠️ MISSION CANCELLED by driver - DRV-1770388353 (UNIT-491)",
+"type": "WARNING"
+},
+{
+"id": "0361421a",
+"ts": "2026-02-06T20:10:52.340710",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "Mission DRV-1770388353 declined by UNIT-491. Reason: Too far",
+"type": "DECLINE"
+},
+{
+"id": "0c1bcbae",
+"ts": "2026-02-06T20:17:14.226184",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "Mission DRV-1770388353 declined by UNIT-491. Reason: On break",
+"type": "DECLINE"
+},
+{
+"id": "fdb4d69c",
+"ts": "2026-02-06T20:33:39.621120",
+"sender": "HQ",
+"recipient": "UNIT-491",
+"message": "hi",
+"type": "HQ_BROADCAST"
+},
+{
+"id": "26e7ceb9",
+"ts": "2026-02-06T20:34:35.018411",
+"sender": "HQ",
+"recipient": "ALL",
+"message": "Proceed to destination. Maintain speed.",
+"type": "HQ_BROADCAST"
+},
+{
+"id": "7b41a198",
+"ts": "2026-02-06T20:50:38.197572",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "hi",
+"type": "STATUS"
+},
+{
+"id": "c1d4ce94",
+"ts": "2026-02-06T20:50:38.198508",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "hi",
+"type": "STATUS"
+},
+{
+"id": "2e0631ac",
+"ts": "2026-02-06T20:50:43.426321",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "hi",
+"type": "STATUS"
+},
+{
+"id": "7eff3489",
+"ts": "2026-02-06T20:50:43.426958",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "hi",
+"type": "STATUS"
+},
+{
+"id": "87d5b3cc",
+"ts": "2026-02-06T21:05:20.628548",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "Copy. Acknowledged.",
+"type": "STATUS"
+},
+{
+"id": "037e370d",
+"ts": "2026-02-06T21:05:20.629510",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "Copy. Acknowledged.",
+"type": "STATUS"
+},
+{
+"id": "5af3c5bd",
+"ts": "2026-02-06T23:20:37.232987",
+"sender": "HQ",
+"recipient": "ALL",
+"message": "Take alternate route. Traffic ahead.",
+"type": "HQ_REROUTE"
+},
+{
+"id": "db2a72fe",
+"ts": "2026-02-07T00:03:43.062959",
+"sender": "HQ",
+"recipient": "ALL",
+"message": "🚨 NEW MISSION CMD-1770402823-598: Amrita AIMS (Edappally) → Apollo Adlux (Angamaly). Mission will appear automatically.",
+"type": "HQ_DISPATCH"
+},
+{
+"id": "711d441f",
+"ts": "2026-02-07T15:10:08.961416",
+"sender": "HQ",
+"recipient": "ALL",
+"message": "🚨 NEW MISSION CMD-1770457208-932: Amrita AIMS (Edappally) → Carmel Hospital (Aluva). Mission will appear automatically.",
+"type": "HQ_DISPATCH"
+},
+{
+"id": "584bb8db",
+"ts": "2026-02-08T16:22:02.513715",
+"sender": "HQ",
+"recipient": "ALL",
+"message": "🚨 NEW MISSION CMD-1770547922-746: Don Bosco Hospital → EMC (Palarivattom). Mission will appear automatically.",
+"type": "HQ_DISPATCH"
+},
+{
+"id": "ffdcaa32",
+"ts": "2026-02-08T17:26:25.793206",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "Driver-initiated run: DRV-1770551785 — UNIT-491 Al Shifa Hospital (Kacheripady) → Amrita Institute of Medical Sciences (Edappally)",
+"type": "STATUS"
+},
+{
+"id": "f5f02753",
+"ts": "2026-02-08T17:27:23.797781",
+"sender": "HQ",
+"recipient": "ALL",
+"message": "⚠️ Mission DRV-1770551785 re-dispatched — UNIT-491 offline. Al Shifa Hospital (Kacheripady) → Amrita Institute of Medical Sciences (Edappally)",
+"type": "HQ_ALERT"
+},
+{
+"id": "f9dfda51",
+"ts": "2026-02-08T17:27:59.324918",
+"sender": "HQ",
+"recipient": "ALL",
+"message": "🚨 NEW MISSION CMD-1770551879-681: Al Shifa Hospital (Kacheripady) → City Hospital (MG Road, Shenoys). Mission will appear automatically.",
+"type": "HQ_DISPATCH"
+},
+{
+"id": "6e9e5000",
+"ts": "2026-02-08T17:28:38.916920",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "ARRIVED AT HOSPITAL - UNIT-491 at Amrita Institute of Medical Sciences (Edappally)",
+"type": "STATUS"
+},
+{
+"id": "939ad66e",
+"ts": "2026-02-08T17:29:08.500439",
+"sender": "HQ",
+"recipient": "ALL",
+"message": "⚠️ Mission DRV-1770551785 re-dispatched — UNIT-491 offline. Al Shifa Hospital (Kacheripady) → Amrita Institute of Medical Sciences (Edappally)",
+"type": "HQ_ALERT"
+},
+{
+"id": "53807683",
+"ts": "2026-02-08T17:33:54.011016",
+"sender": "HQ",
+"recipient": "ALL",
+"message": "Green Wave GRANTED — Proceed with caution.",
+"type": "HQ_GREENWAVE"
+},
+{
+"id": "be6de38d",
+"ts": "2026-02-08T17:33:59.619297",
+"sender": "HQ",
+"recipient": "ALL",
+"message": "Standby — Await further instructions.",
+"type": "HQ_ALERT"
+},
+{
+"id": "c5df9080",
+"ts": "2026-02-08T17:34:10.483658",
+"sender": "HQ",
+"recipient": "ALL",
+"message": "Please share your current location.",
+"type": "HQ_BROADCAST"
+},
+{
+"id": "121f27f9",
+"ts": "2026-02-08T17:34:14.540176",
+"sender": "HQ",
+"recipient": "ALL",
+"message": "hi babe",
+"type": "HQ_BROADCAST"
+},
+{
+"id": "0524884e",
+"ts": "2026-02-08T17:34:26.059352",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "SOS - EMERGENCY at (9.9787, 76.2867)",
+"type": "CRITICAL"
+},
+{
+"id": "b3975187",
+"ts": "2026-02-08T17:34:26.064152",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "SOS - EMERGENCY at (9.9787, 76.2867)",
+"type": "CRITICAL"
+},
+{
+"id": "2541df0e",
+"ts": "2026-02-09T00:44:09.510394",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "asad",
+"type": "STATUS"
+},
+{
+"id": "dc5c0e8c",
+"ts": "2026-02-09T00:44:09.511586",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "asad",
+"type": "STATUS"
+},
+{
+"id": "297bce14",
+"ts": "2026-02-09T00:44:14.967024",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "asad",
+"type": "STATUS"
+},
+{
+"id": "cb8997f3",
+"ts": "2026-02-09T00:44:14.967736",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "asad",
+"type": "STATUS"
+},
+{
+"id": "2e5ca071",
+"ts": "2026-02-09T00:44:17.392609",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "asad",
+"type": "STATUS"
+},
+{
+"id": "cce6dff3",
+"ts": "2026-02-09T00:44:17.394497",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "asad",
+"type": "STATUS"
+},
+{
+"id": "d5147e67",
+"ts": "2026-02-09T00:44:19.059152",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "asad",
+"type": "STATUS"
+},
+{
+"id": "8a2ee620",
+"ts": "2026-02-09T00:44:19.060440",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "asad",
+"type": "STATUS"
+},
+{
+"id": "edb39d9a",
+"ts": "2026-02-09T00:44:20.435701",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "asad",
+"type": "STATUS"
+},
+{
+"id": "ebc9f054",
+"ts": "2026-02-09T00:44:20.436739",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "asad",
+"type": "STATUS"
+},
+{
+"id": "9ec06d89",
+"ts": "2026-02-09T00:44:22.290542",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "asad",
+"type": "STATUS"
+},
+{
+"id": "48afc261",
+"ts": "2026-02-09T00:44:22.291643",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "asad",
+"type": "STATUS"
+},
+{
+"id": "665702e2",
+"ts": "2026-02-09T00:44:25.022461",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "asad",
+"type": "STATUS"
+},
+{
+"id": "d11b320b",
+"ts": "2026-02-09T00:44:25.023801",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "asad",
+"type": "STATUS"
+},
+{
+"id": "033c17d5",
+"ts": "2026-02-09T00:44:37.352498",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "LOCATION: (9.9734, 76.2818)",
+"type": "STATUS"
+},
+{
+"id": "099439fd",
+"ts": "2026-02-09T00:44:37.353252",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "LOCATION: (9.9734, 76.2818)",
+"type": "STATUS"
+},
+{
+"id": "7e4d8031",
+"ts": "2026-02-09T17:39:33.284288",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "Driver-initiated run: DRV-1770638973 — UNIT-491 Al Shifa Hospital (Kacheripady) → Amrita Institute of Medical Sciences (Edappally)",
+"type": "STATUS"
+},
+{
+"id": "c45cab97",
+"ts": "2026-02-09T17:39:48.514881",
+"sender": "HQ",
+"recipient": "ALL",
+"message": "⚠️ Mission DRV-1770638973 re-dispatched — UNIT-491 offline. Al Shifa Hospital (Kacheripady) → Amrita Institute of Medical Sciences (Edappally)",
+"type": "HQ_ALERT"
+},
+{
+"id": "a3852cc2",
+"ts": "2026-02-09T17:41:51.361690",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "⚠️ MISSION CANCELLED by driver - DRV-1770638973 (UNIT-491)",
+"type": "WARNING"
+},
+{
+"id": "6458b309",
+"ts": "2026-02-12T16:00:27.950549",
+"sender": "HQ",
+"recipient": "ALL",
+"message": "⚠️ Mission DRV-1770638973 re-dispatched — UNIT-491 offline. Al Shifa Hospital (Kacheripady) → Amrita Institute of Medical Sciences (Edappally)",
+"type": "HQ_ALERT"
+},
+{
+"id": "5643fab5",
+"ts": "2026-02-12T16:01:52.930949",
+"sender": "HQ",
+"recipient": "UNIT-491",
+"message": "🚨 NEW MISSION CMD-1770892312-578: Al Shifa Hospital (Kacheripady) → City Hospital (MG Road, Shenoys). Notes: HEART PATIENT . Mission will appear automatically.",
+"type": "HQ_DISPATCH"
+},
+{
+"id": "438bf61d",
+"ts": "2026-02-12T16:02:36.612074",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "SOS - EMERGENCY at (9.9787, 76.2867)",
+"type": "CRITICAL"
+},
+{
+"id": "fe19b6ee",
+"ts": "2026-02-12T16:02:36.617650",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "SOS - EMERGENCY at (9.9787, 76.2867)",
+"type": "CRITICAL"
+},
+{
+"id": "1794ed4b",
+"ts": "2026-02-12T16:03:14.559854",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "Green Wave request from UNIT-491",
+"type": "GREENWAVE"
+},
+{
+"id": "b163460b",
+"ts": "2026-02-12T17:25:26.636788",
+"sender": "HQ",
+"recipient": "ALL",
+"message": "⚠️ Mission CMD-1770892312-578 re-dispatched — UNIT-491 offline. Al Shifa Hospital (Kacheripady) → City Hospital (MG Road, Shenoys)",
+"type": "HQ_ALERT"
+},
+{
+"id": "6d05f1d4",
+"ts": "2026-02-15T20:41:18.613469",
+"sender": "HQ",
+"recipient": "UNIT-491",
+"message": "🚨 NEW MISSION CMD-1771168278-889: Aster Medcity (Cheranelloor) → Apollo Adlux Hospital (Karukutty). Notes: HEART PATIENT . Mission will appear automatically.",
+"type": "HQ_DISPATCH"
+},
+{
+"id": "7f1656e5",
+"ts": "2026-02-15T20:41:50.937230",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "ARRIVED AT PICKUP - UNIT-491 at Aster Medcity (Cheranelloor)",
+"type": "STATUS"
+},
+{
+"id": "6497ee14",
+"ts": "2026-02-15T20:42:03.471932",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "ARRIVED AT HOSPITAL - UNIT-491 at Apollo Adlux Hospital (Karukutty)",
+"type": "STATUS"
+},
+{
+"id": "cd8d75c8",
+"ts": "2026-02-15T20:42:08.337523",
+"sender": "HQ",
+"recipient": "ALL",
+"message": "⚠️ Mission CMD-1771168278-889 re-dispatched — UNIT-491 offline. Aster Medcity (Cheranelloor) → Apollo Adlux Hospital (Karukutty)",
+"type": "HQ_ALERT"
+},
+{
+"id": "20335297",
+"ts": "2026-02-15T20:42:08.630316",
+"sender": "HQ",
+"recipient": "ALL",
+"message": "Proceed to destination. Maintain speed.",
+"type": "HQ_BROADCAST"
+},
+{
+"id": "3aaf1827",
+"ts": "2026-02-15T20:42:20.080758",
+"sender": "HQ",
+"recipient": "ALL",
+"message": "Take alternate route. Traffic ahead.",
+"type": "HQ_REROUTE"
+},
+{
+"id": "dd09f6e2",
+"ts": "2026-02-15T20:42:35.166378",
+"sender": "HQ",
+"recipient": "UNIT-491",
+"message": "HI BBY",
+"type": "HQ_BROADCAST"
+},
+{
+"id": "f432edae",
+"ts": "2026-02-15T20:42:45.061068",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "GREEN WAVE REQUEST",
+"type": "REQUEST"
+},
+{
+"id": "bfdad42d",
+"ts": "2026-02-15T20:42:45.068055",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "GREEN WAVE REQUEST",
+"type": "REQUEST"
+},
+{
+"id": "0c72eb06",
+"ts": "2026-02-15T20:42:54.089279",
+"sender": "HQ",
+"recipient": "UNIT-491",
+"message": "Green Wave GRANTED — Proceed with caution.",
+"type": "HQ_GREENWAVE"
+},
+{
+"id": "47da1456",
+"ts": "2026-02-17T00:07:00.488049",
+"sender": "HQ",
+"recipient": "ALL",
+"message": "🚨 NEW MISSION CMD-1771267020-277: Amrita Institute of Medical Sciences (Edappally) → Fort Kochi Taluk Hospital. Mission will appear automatically.",
+"type": "HQ_DISPATCH"
+},
+{
+"id": "79d81d57",
+"ts": "2026-02-17T00:15:56.116865",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "Mission CMD-1771267020-277 declined by UNIT-491. Reason: On break",
+"type": "DECLINE"
+},
+{
+"id": "547f8694",
+"ts": "2026-02-17T00:17:22.791968",
+"sender": "HQ",
+"recipient": "ALL",
+"message": "🚨 NEW MISSION CMD-1771267642-395: Amrita Institute of Medical Sciences (Edappally) → Carmel Hospital (Aluva). Notes: HEART PATIENT. Mission will appear automatically.",
+"type": "HQ_DISPATCH"
+},
+{
+"id": "30cae03e",
+"ts": "2026-02-17T00:18:26.528356",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "ARRIVED AT PICKUP - UNIT-491 at Amrita Institute of Medical Sciences (Edappally)",
+"type": "STATUS"
+},
+{
+"id": "e7759cdc",
+"ts": "2026-02-17T00:18:41.541234",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "ARRIVED AT HOSPITAL - UNIT-491 at Carmel Hospital (Aluva)",
+"type": "STATUS"
+},
+{
+"id": "7e3117c1",
+"ts": "2026-02-17T00:18:51.349103",
+"sender": "HQ",
+"recipient": "ALL",
+"message": "⚠️ Mission CMD-1771267642-395 re-dispatched — UNIT-491 offline. Amrita Institute of Medical Sciences (Edappally) → Carmel Hospital (Aluva)",
+"type": "HQ_ALERT"
+},
+{
+"id": "79a999b0",
+"ts": "2026-02-17T00:18:51.644835",
+"sender": "HQ",
+"recipient": "ALL",
+"message": "Proceed to destination. Maintain speed.",
+"type": "HQ_BROADCAST"
+},
+{
+"id": "650d3c45",
+"ts": "2026-02-17T00:24:32.082717",
+"sender": "HQ",
+"recipient": "ALL",
+"message": "Green Wave GRANTED — Proceed with caution.",
+"type": "HQ_GREENWAVE"
+},
+{
+"id": "f2df9a3a",
+"ts": "2026-02-17T11:25:55.167990",
+"sender": "HQ",
+"recipient": "UNIT-491",
+"message": "🚨 NEW MISSION CMD-1771307755-139: Amrita Institute of Medical Sciences (Edappally) → Al Shifa Hospital (Kacheripady). Notes: HEART PATIENT. Mission will appear automatically.",
+"type": "HQ_DISPATCH"
+},
+{
+"id": "6394569d",
+"ts": "2026-02-17T11:26:47.746058",
+"sender": "HQ",
+"recipient": "ALL",
+"message": "⚠️ Mission CMD-1771307755-139 re-dispatched — UNIT-491 offline. Amrita Institute of Medical Sciences (Edappally) → Al Shifa Hospital (Kacheripady)",
+"type": "HQ_ALERT"
+},
+{
+"id": "0f7c1182",
+"ts": "2026-02-17T11:26:47.975998",
+"sender": "HQ",
+"recipient": "ALL",
+"message": "Green Wave GRANTED — Proceed with caution.",
+"type": "HQ_GREENWAVE"
+},
+{
+"id": "a4e201a7",
+"ts": "2026-03-31T17:22:24.973849",
+"sender": "HQ",
+"recipient": "ALL",
+"message": "🚨 NEW MISSION CMD-1774957944-426: Carmel Hospital (Aluva) → Najath Hospital (Aluva). Mission will appear automatically.",
+"type": "HQ_DISPATCH"
+},
+{
+"id": "949bf023",
+"ts": "2026-03-31T17:22:58.237644",
+"sender": "HQ",
+"recipient": "ALL",
+"message": "⚠️ Mission CMD-1774957944-426 re-dispatched — UNIT-491 offline. Carmel Hospital (Aluva) → Najath Hospital (Aluva)",
+"type": "HQ_ALERT"
+},
+{
+"id": "df218a04",
+"ts": "2026-03-31T17:23:24.325568",
+"sender": "HQ",
+"recipient": "ALL",
+"message": "🚨 NEW MISSION CMD-1774958004-901: Carmel Hospital (Aluva) → Najath Hospital (Aluva). Mission will appear automatically.",
+"type": "HQ_DISPATCH"
+},
+{
+"id": "5a13537b",
+"ts": "2026-03-31T17:24:09.065933",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "ARRIVED AT PICKUP - UNIT-491 at Carmel Hospital (Aluva)",
+"type": "STATUS"
+},
+{
+"id": "94480e14",
+"ts": "2026-03-31T20:29:41.177110",
+"sender": "HQ",
+"recipient": "ALL",
+"message": "🚨 NEW MISSION CMD-1774969181-669: Al Shifa Hospital (Kacheripady) → City Hospital (MG Road, Shenoys). Mission will appear automatically.",
+"type": "HQ_DISPATCH"
+},
+{
+"id": "c1fe9682",
+"ts": "2026-03-31T20:31:07.320072",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "⚠️ MISSION CANCELLED by driver - CMD-1774969181-669 (UNIT-491)",
+"type": "WARNING"
+},
+{
+"id": "aea9fa8a",
+"ts": "2026-04-01T05:22:38.942265",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "hi",
+"type": "STATUS"
+},
+{
+"id": "430626c2",
+"ts": "2026-04-01T05:22:38.943793",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "hi",
+"type": "STATUS"
+},
+{
+"id": "d962780f",
+"ts": "2026-04-01T05:22:40.655033",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "hi",
+"type": "STATUS"
+},
+{
+"id": "583aa62f",
+"ts": "2026-04-01T05:22:40.656854",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "hi",
+"type": "STATUS"
+},
+{
+"id": "2f03f21b",
+"ts": "2026-04-01T05:22:41.995151",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "hi",
+"type": "STATUS"
+},
+{
+"id": "2bcaae19",
+"ts": "2026-04-01T05:22:41.996990",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "hi",
+"type": "STATUS"
+},
+{
+"id": "6d7c8bc3",
+"ts": "2026-04-01T05:22:43.981901",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "hi",
+"type": "STATUS"
+},
+{
+"id": "76b28445",
+"ts": "2026-04-01T05:22:43.984839",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "hi",
+"type": "STATUS"
+},
+{
+"id": "d105274f",
+"ts": "2026-04-01T05:22:44.439746",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "hi",
+"type": "STATUS"
+},
+{
+"id": "d680e2e5",
+"ts": "2026-04-01T05:22:44.441775",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "hi",
+"type": "STATUS"
+},
+{
+"id": "4fb97d67",
+"ts": "2026-04-01T05:45:48.056682",
+"sender": "HQ",
+"recipient": "ALL",
+"message": "🚨 NEW MISSION CMD-1775002548-134: Al Shifa Hospital (Kacheripady) → City Hospital (MG Road, Shenoys). Mission will appear automatically.",
+"type": "HQ_DISPATCH"
+},
+{
+"id": "51532f93",
+"ts": "2026-04-01T05:47:11.063949",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "Driver-initiated run: DRV-1775002631 — UNIT-491 Al Shifa Hospital (Kacheripady) → Amrita Institute of Medical Sciences (Edappally)",
+"type": "STATUS"
+},
+{
+"id": "79452089",
+"ts": "2026-04-01T05:58:58.503935",
+"sender": "HQ",
+"recipient": "ALL",
+"message": "⚠️ Mission CMD-1775002548-134 re-dispatched — UNIT-491 offline. Al Shifa Hospital (Kacheripady) → City Hospital (MG Road, Shenoys)",
+"type": "HQ_ALERT"
+},
+{
+"id": "eb0e80d2",
+"ts": "2026-04-01T05:58:58.505994",
+"sender": "HQ",
+"recipient": "ALL",
+"message": "⚠️ Mission DRV-1775002631 re-dispatched — UNIT-491 offline. Al Shifa Hospital (Kacheripady) → Amrita Institute of Medical Sciences (Edappally)",
+"type": "HQ_ALERT"
+},
+{
+"id": "64109cf4",
+"ts": "2026-04-01T05:59:04.385014",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "Mission CMD-1775002548-134 declined by UNIT-491. Reason:",
+"type": "DECLINE"
+},
+{
+"id": "50244cc1",
+"ts": "2026-04-01T06:00:41.520361",
+"sender": "HQ",
+"recipient": "ALL",
+"message": "⚠️ Mission DRV-1775002631 re-dispatched — UNIT-491 offline. Al Shifa Hospital (Kacheripady) → Amrita Institute of Medical Sciences (Edappally)",
+"type": "HQ_ALERT"
+},
+{
+"id": "aa404d2a",
+"ts": "2026-04-01T06:13:06.444787",
+"sender": "HQ",
+"recipient": "ALL",
+"message": "⚠️ Mission DRV-1775002631 re-dispatched — UNIT-491 offline. Al Shifa Hospital (Kacheripady) → Amrita Institute of Medical Sciences (Edappally)",
+"type": "HQ_ALERT"
+},
+{
+"id": "d1200711",
+"ts": "2026-04-01T06:14:52.010171",
+"sender": "HQ",
+"recipient": "ALL",
+"message": "🚨 NEW MISSION CMD-1775004291-657: Al Shifa Hospital (Kacheripady) → Sree Sudheendra Medical Mission (Chittoor Road). Mission will appear automatically.",
+"type": "HQ_DISPATCH"
+},
+{
+"id": "487a4d1f",
+"ts": "2026-04-01T06:28:38.572789",
+"sender": "HQ",
+"recipient": "ALL",
+"message": "🚨 NEW MISSION CMD-1775005118-810: Al Shifa Hospital (Kacheripady) → Sree Sudheendra Medical Mission (Chittoor Road). Mission will appear automatically.",
+"type": "HQ_DISPATCH"
+},
+{
+"id": "9eb67247",
+"ts": "2026-04-01T06:42:38.598201",
+"sender": "HQ",
+"recipient": "ALL",
+"message": "⚠️ Mission CMD-1775004291-657 re-dispatched — UNIT-491 offline. Al Shifa Hospital (Kacheripady) → Sree Sudheendra Medical Mission (Chittoor Road)",
+"type": "HQ_ALERT"
+},
+{
+"id": "ee800174",
+"ts": "2026-04-01T06:42:38.601359",
+"sender": "HQ",
+"recipient": "ALL",
+"message": "⚠️ Mission CMD-1775005118-810 re-dispatched — UNIT-491 offline. Al Shifa Hospital (Kacheripady) → Sree Sudheendra Medical Mission (Chittoor Road)",
+"type": "HQ_ALERT"
+},
+{
+"id": "8d7d57c2",
+"ts": "2026-04-01T06:43:23.887333",
+"sender": "HQ",
+"recipient": "ALL",
+"message": "🚨 NEW MISSION CMD-1775006003-498: Al Shifa Hospital (Kacheripady) → Sree Sudheendra Medical Mission (Chittoor Road). Mission will appear automatically.",
+"type": "HQ_DISPATCH"
+},
+{
+"id": "9f4c5e84",
+"ts": "2026-04-01T06:50:31.446356",
+"sender": "UNIT-491",
+"recipient": "HQ",
+"message": "⚠️ MISSION CANCELLED by driver - CMD-1775006003-498 (UNIT-491)",
+"type": "WARNING"
+},
+{
+"id": "fe9c3b78",
+"ts": "2026-04-01T07:00:01.209058",
+"sender": "HQ",
+"recipient": "ALL",
+"message": "⚠️ Mission CMD-1775005118-810 re-dispatched — UNIT-491 offline. Al Shifa Hospital (Kacheripady) → Sree Sudheendra Medical Mission (Chittoor Road)",
+"type": "HQ_ALERT"
+},
+{
+"id": "321414b3",
+"ts": "2026-04-01T15:50:30.806209",
+"sender": "HQ",
+"recipient": "ALL",
+"message": "🚨 NEW MISSION CMD-1775038830-890: Al Shifa Hospital (Kacheripady) → Cimar Cochin Hospital (Cheranelloor). Mission will appear automatically.",
+"type": "HQ_DISPATCH"
+},
+{
+"id": "544339d3",
+"ts": "2026-04-01T15:52:57.578447",
+"sender": "HQ",
+"recipient": "ALL",
+"message": "⚠️ Mission CMD-1775038830-890 re-dispatched — UNIT-491 offline. Al Shifa Hospital (Kacheripady) → Cimar Cochin Hospital (Cheranelloor)",
+"type": "HQ_ALERT"
+},
+{
+"id": "e46455f4",
+"ts": "2026-04-01T15:53:45.178223",
+"sender": "HQ",
+"recipient": "ALL",
+"message": "Green Wave GRANTED — Aluva Pump Junc. Proceed with caution.",
+"type": "HQ_GREENWAVE"
+}
+]
